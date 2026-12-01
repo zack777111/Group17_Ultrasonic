@@ -1,3 +1,4 @@
+<img width="1560" height="612" alt="wiring" src="https://github.com/user-attachments/assets/46b03acb-6cf0-496d-9b10-778c1529fabc" />
 # 超音波打磚塊
 
 ## 必要環境與函式庫
